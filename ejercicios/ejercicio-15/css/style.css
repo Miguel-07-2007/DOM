@@ -1,0 +1,4 @@
+.completada .nombre_tarea {
+    text-decoration: line-through;
+    color: gray;
+}

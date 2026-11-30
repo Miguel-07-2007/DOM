@@ -4,7 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicio 14</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <main><div class="container">
+        <div class="row mt-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <form id="form_gastos">
+                    <div class="mb-3">
+                        <label for="presupuesto_inicial" class="form-label">Presupuesto inicial</label>
+                        <input type="number" class="form-control" id="presupuesto_inicial" name="presupuesto_inicial" min="0" step="0.01" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="nombre_gasto" class="form-label">Nombre del gasto</label>
+                        <input type="text" class="form-control" id="nombre_gasto" name="nombre_gasto" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="valor_gasto" class="form-label">Valor del gasto</label>
+                        <input type="number" class="form-control" id="valor_gasto" name="valor_gasto" min="0.01" step="0.01" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Agregar gasto</button>
+                    <p id="mensaje" class="text-danger mt-2" role="alert"></p>
+                </form>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card" id="resumen">
+                    <div class="card-body">
+                        <h2 class="card-title h5">Resumen</h2>
+                        <p>Presupuesto inicial: $<span id="presupuesto_resumen">0.00</span></p>
+                        <ul id="lista_gastos" class="list-group mb-3"></ul>
+                        <p>Total gastado: $<span id="total_gastado">0.00</span></p>
+                        <p class="mb-0">Saldo disponible: $<span id="saldo_disponible">0.00</span></p>
+                        <p id="aviso_presupuesto" class="text-danger mt-2 mb-0" role="status"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div></main>
+    <script src="js/script.js"></script>
 </body>
 </html>
